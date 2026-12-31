@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="spritesheet.png">
+  <SubTexture name="idle_01" x="1" y="1" width="1212" height="968"/>
+  <SubTexture name="idle_02" x="1214" y="1" width="1212" height="968"/>
+  <SubTexture name="idle_03" x="2427" y="1" width="1212" height="968"/>
+  <SubTexture name="idle_04" x="1" y="970" width="1212" height="968"/>
+  <SubTexture name="idle_05" x="1214" y="970" width="1212" height="968"/>
+</TextureAtlas>

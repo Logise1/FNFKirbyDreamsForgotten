@@ -100,6 +100,10 @@ function update(elapsed:Float) {
 		persistentDraw = true;
 	}
 
+	if (prevselect[0] != curselect[0] || prevselect[1] != curselect[1]){
+		CoolUtil.playMenuSFX(0, 0.7);
+	}
+
 	if ((FlxG.keys.justPressed.ENTER && !FlxG.mouse.visible) || (FlxG.mouse.justPressed && FlxG.mouse.visible)) {
 		if (curselect[0] == 0 && curselect[1] == 0){
 			//options

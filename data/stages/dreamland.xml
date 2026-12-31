@@ -4,7 +4,7 @@
 	<sprite name="sky" sprite="sky" x="-450" y="-520" scale="0.95" updateHitbox="true" scroll="0.7"/>
 	<sprite name="mountains" sprite="mountains" x="-450" y="-520" scale="0.95" updateHitbox="true" scroll="0.8"/>
 	<sprite name="water" sprite="water" x="-450" y="-520" scale="0.95" updateHitbox="true" scroll="0.85"/>
-	<sprite name="this shouldn&#039;t be visible" sprite="hills" x="3195" y="-565" scalex="-1.95" scaley="0.95" scroll="0.99"/>
+	<sprite name="this shouldnt be visible" sprite="hills" x="3195" y="-565" scalex="-1.95" scaley="0.95" scroll="0.99"/>
 	<sprite name="hills" sprite="hills" x="-450" y="-520" scale="0.95" updateHitbox="true" scroll="0.99"/>
 	<sprite name="tree" sprite="tree" x="-450" y="-520" scale="0.95" updateHitbox="true" scrollx="0.93" scrolly="1"/>
 	<sprite name="treeBack" sprite="treeback" x="-450" y="-520" scale="0.95" updateHitbox="true" scrollx="0.97" scrolly="1"/>
@@ -12,6 +12,6 @@
 	<girlfriend x="706" y="-331" scroll="0.99"/>
 	<dad x="98" y="11"/>
 	<boyfriend x="1308" y="-8"/>
-	<sprite name="treeFront" sprite="waterswirl" x="-450" y="-520" scale="0.95" updateHitbox="true" scroll="0.75"/>
+	<sprite name="treeFront" sprite="waterswirl" x="-450" y="-610" scale="0.95" updateHitbox="true" scrollx="0.75" scrolly="0.87"/>
 	<sprite name="overlay2" sprite="overlay" x="1960" y="-612" scalex="-1" scaley="1" scroll="0.95" skewx="0" skewy="0"/>
 </stage>
